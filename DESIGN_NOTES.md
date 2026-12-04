@@ -1,0 +1,7 @@
+# Design notes — Stellar research edition
+
+This replaces the December 2 aerospace redesign with an editorial, research-first layout. The five reference swatches are #0B1C3B, #7A4BA8, #D58BE8, #6EC9E8 and #F6D48F. Midnight navy dominates, violet is confined to atmospheric depth and analytical highlights, cyan is reserved for technical detail, and orchid and gold are sparse secondary accents. Neutral off-white and slate-blue text provide contrast. The reference photograph is not reproduced.
+
+The hero uses scalable vector geometry, a lightweight orbital-marker animation and a system sans-serif font stack. GitHub controls native Markdown typography, so no custom page-level fonts or CSS are promised. The repeated typing GIF and redundant project/timeline/footer banners are deliberately removed. One compact research diagram and one flagship-project image remain; the other projects use native Markdown titles, brief descriptions and technology tags.
+
+Research and project claims are carried over from the earlier audited profile. Spacecraft pose work is described as a research direction; C++ and CUDA remain developing skills. Historical academic figures and personal interests are kept in a collapsible section. No X handle, publications, metrics or experience have been invented. The analytics graphic initially displays the dated historical snapshot, not live data. The existing refresh script has been recolored to match the new design.
